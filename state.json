@@ -10,7 +10,7 @@
    "date": "12/01/2027",
    "deadline": "06/01/2027",
    "fmt": "CENT@UNI",
-   "seats": "19",
+   "seats": "17",
    "seen_open": true,
    "uni": "Politecnico di Torino"
   },
@@ -33,7 +33,7 @@
    "deadline": "11/12/2026",
    "fmt": "CENT@UNI",
    "low_alerted": true,
-   "seats": "3",
+   "seats": "4",
    "seen_open": true,
    "uni": "Universita' degli studi di Messina"
   }
