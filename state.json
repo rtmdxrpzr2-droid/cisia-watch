@@ -40,15 +40,14 @@
    "uni": "Universita' Degli Studi di Trieste"
   },
   "CENT@UNI|Universita' degli studi di Messina|17/12/2026": {
-   "available": true,
+   "available": false,
    "city": "MESSINA",
-   "closed": null,
+   "closed": "full",
    "date": "17/12/2026",
    "deadline": "11/12/2026",
    "deadline_reminded": true,
    "fmt": "CENT@UNI",
-   "low_alerted": true,
-   "seats": "1",
+   "seats": null,
    "seen_open": true,
    "uni": "Universita' degli studi di Messina"
   }
