@@ -1,6 +1,9 @@
 {
  "health": {
-  "last_daily": "2026-12-10"
+  "last_daily": "2026-12-10",
+  "warnings": [
+   "Yeni durum yazısı \"NOT BOOKABLE\" (Trieste 12/01) — son durumunu koruyorum"
+  ]
  },
  "rows": {
   "CENT@UNI|Politecnico di Torino|12/01/2027": {
