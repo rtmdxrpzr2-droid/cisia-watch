@@ -20,7 +20,7 @@
   "CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche|17/12/2026": {
    "available": false,
    "city": "ROMA",
-   "closed": "full",
+   "closed": "closed",
    "date": "17/12/2026",
    "deadline": "11/12/2026",
    "fmt": "CENT@UNI",
@@ -42,7 +42,7 @@
   "CENT@UNI|Universita' degli studi di Messina|17/12/2026": {
    "available": false,
    "city": "MESSINA",
-   "closed": "full",
+   "closed": "closed",
    "date": "17/12/2026",
    "deadline": "11/12/2026",
    "deadline_reminded": true,
