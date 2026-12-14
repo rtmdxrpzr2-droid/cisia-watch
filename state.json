@@ -26,14 +26,13 @@
    "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
   },
   "CENT@UNI|Universita' Degli Studi di Trieste|12/01/2027": {
-   "available": true,
+   "available": false,
    "city": "TRIESTE",
-   "closed": null,
+   "closed": "full",
    "date": "12/01/2027",
    "deadline": "06/01/2027",
    "fmt": "CENT@UNI",
-   "low_alerted": true,
-   "seats": "1",
+   "seats": null,
    "seen_open": true,
    "uni": "Universita' Degli Studi di Trieste"
   },
