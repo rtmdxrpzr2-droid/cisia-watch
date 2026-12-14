@@ -32,7 +32,8 @@
    "date": "12/01/2027",
    "deadline": "06/01/2027",
    "fmt": "CENT@UNI",
-   "seats": "14",
+   "low_alerted": true,
+   "seats": "9",
    "seen_open": true,
    "uni": "Universita' Degli Studi di Trieste"
   },
