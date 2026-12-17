@@ -14,17 +14,6 @@
    "seen_open": true,
    "uni": "Politecnico di Torino"
   },
-  "CENT@UNI|Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche|17/12/2026": {
-   "available": false,
-   "city": "ROMA",
-   "closed": "closed",
-   "date": "17/12/2026",
-   "deadline": "11/12/2026",
-   "fmt": "CENT@UNI",
-   "seats": null,
-   "seen_open": true,
-   "uni": "Sapienza Universita' di Roma - Facolta' di Ingegneria (I3S) - Dipartimento di Scienze statistiche"
-  },
   "CENT@UNI|Universita' Degli Studi di Trieste|12/01/2027": {
    "available": false,
    "city": "TRIESTE",
@@ -35,18 +24,6 @@
    "seats": null,
    "seen_open": true,
    "uni": "Universita' Degli Studi di Trieste"
-  },
-  "CENT@UNI|Universita' degli studi di Messina|17/12/2026": {
-   "available": false,
-   "city": "MESSINA",
-   "closed": "closed",
-   "date": "17/12/2026",
-   "deadline": "11/12/2026",
-   "deadline_reminded": true,
-   "fmt": "CENT@UNI",
-   "seats": null,
-   "seen_open": true,
-   "uni": "Universita' degli studi di Messina"
   }
  }
 }
