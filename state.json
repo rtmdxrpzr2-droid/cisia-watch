@@ -15,25 +15,25 @@
    "uni": "Politecnico di Torino"
   },
   "CENT@UNI|Universita' Degli Studi di Trieste|12/01/2027": {
-   "available": false,
-   "city": "TRIESTE",
-   "closed": "full",
-   "date": "12/01/2027",
-   "deadline": "06/01/2027",
-   "fmt": "CENT@UNI",
-   "seats": null,
-   "seen_open": true,
-   "uni": "Universita' Degli Studi di Trieste"
-  },
-  "CENT@UNI|Università Degli Studi Di Napoli Federico II|12/01/2027": {
    "available": true,
-   "city": "NAPOLI",
+   "city": "TRIESTE",
    "closed": null,
    "date": "12/01/2027",
    "deadline": "06/01/2027",
    "fmt": "CENT@UNI",
    "low_alerted": true,
    "seats": "1",
+   "seen_open": true,
+   "uni": "Universita' Degli Studi di Trieste"
+  },
+  "CENT@UNI|Università Degli Studi Di Napoli Federico II|12/01/2027": {
+   "available": false,
+   "city": "NAPOLI",
+   "closed": "full",
+   "date": "12/01/2027",
+   "deadline": "06/01/2027",
+   "fmt": "CENT@UNI",
+   "seats": null,
    "seen_open": true,
    "uni": "Università Degli Studi Di Napoli Federico II"
   }
